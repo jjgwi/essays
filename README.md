@@ -1,3 +1,2 @@
-Physics from the Viewpoint of Bounded Observers.
-Essays on quantum observation, boundary response, and bounded observers
+Essays on physics, philosophy and education:
 https://jjgwi.github.io/essays/index.html
